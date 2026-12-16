@@ -65,7 +65,7 @@
         <!-- javafx is either provided or put on the classpath (in profile running) -->
         <openjfx.scope>provided</openjfx.scope>
 
-        <surefire.version>3.6.1</surefire.version>
+        <surefire.version>3.7.0</surefire.version>
         <checkstyle.version>14.5.0</checkstyle.version>
         <checkstyle.plugin.version>3.6.0</checkstyle.plugin.version>
         <javadoc.plugin.version>3.12.0</javadoc.plugin.version>
